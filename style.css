@@ -1,0 +1,14 @@
+body{
+    align-content: center;
+    text-align: center;
+    background-color: lightgray;
+}
+#change{
+    font-size: 1.5em;
+    background-color: lightpink;
+}
+#change:hover{
+    background-color:rgb(21, 222, 181);
+    transition:o.2s ease;
+    color:white
+}
